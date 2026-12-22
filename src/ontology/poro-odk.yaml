@@ -17,18 +17,18 @@ import_group:
     - id: chebi
       mirror_from: http://purl.obolibrary.org/obo/upheno/chebi_slim.owl
     - id: cl
-      use_base: true
+      use_variant: base
     - id: cob
       mirror_from: http://purl.obolibrary.org/obo/cob/cob-root.owl
     - id: go
-      use_base: true
+      use_variant: base
     - id: ncbitaxon
       mirror_from: http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.owl
     - id: pato
-      use_base: true
+      use_variant: base
     - id: ro
-      use_base: true
+      use_variant: base
     - id: uberon
-      use_base: true
+      use_variant: base
 workflows:
   - qc
